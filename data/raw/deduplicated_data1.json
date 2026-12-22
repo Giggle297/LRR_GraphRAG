@@ -1,0 +1,702 @@
+{
+    "ASP.NET_Advanced": {
+        "course_name": "ASP.NET",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "ASP.NET_Beginner": {
+        "course_name": "ASP.NET",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "ASP.NET_Intermediate": {
+        "course_name": "ASP.NET",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "AWS_Advanced": {
+        "course_name": "AWS",
+        "level": "Advanced",
+        "LearningPath": "AWS Fundamentals, IAM, EC2, S3, VPC, Lambda, CloudFormation, Serverless Architectures"
+    },
+    "Angular_Advanced": {
+        "course_name": "Angular",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Angular_Beginner": {
+        "course_name": "Angular",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Angular_Intermediate": {
+        "course_name": "Angular",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Artificial Intelligence_Advanced": {
+        "course_name": "Artificial Intelligence",
+        "level": "Advanced",
+        "LearningPath": "Deep Neural Networks, Advanced AI Models, AI Ethics, Autonomous Systems, AI in Robotics"
+    },
+    "Artificial Intelligence_Beginner": {
+        "course_name": "Artificial Intelligence",
+        "level": "Beginner",
+        "LearningPath": "AI Basics, Problem Solving, Search Algorithms, Constraint Satisfaction Problems"
+    },
+    "Artificial Intelligence_Intermediate": {
+        "course_name": "Artificial Intelligence",
+        "level": "Intermediate",
+        "LearningPath": "Computer Vision, Natural Language Processing, AI Planning, Reinforcement Learning"
+    },
+    "Augmented Reality_Advanced": {
+        "course_name": "Augmented Reality",
+        "level": "Advanced",
+        "LearningPath": "Intro to Augmented Reality, Core Concepts, Advanced Augmented Reality Techniques"
+    },
+    "Augmented Reality_Beginner": {
+        "course_name": "Augmented Reality",
+        "level": "Beginner",
+        "LearningPath": "Intro to Augmented Reality, Core Concepts, Advanced Augmented Reality Techniques"
+    },
+    "Augmented Reality_Intermediate": {
+        "course_name": "Augmented Reality",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Augmented Reality, Core Concepts, Advanced Augmented Reality Techniques"
+    },
+    "Big Data_Advanced": {
+        "course_name": "Big Data",
+        "level": "Advanced",
+        "LearningPath": "Intro to Big Data, Core Concepts, Advanced Big Data Techniques"
+    },
+    "Big Data_Beginner": {
+        "course_name": "Big Data",
+        "level": "Beginner",
+        "LearningPath": "Intro to Big Data, Core Concepts, Advanced Big Data Techniques"
+    },
+    "Big Data_Intermediate": {
+        "course_name": "Big Data",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Big Data, Core Concepts, Advanced Big Data Techniques"
+    },
+    "Blockchain_Advanced": {
+        "course_name": "Blockchain",
+        "level": "Advanced",
+        "LearningPath": "Intro to Blockchain, Core Concepts, Advanced Blockchain Techniques, Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Blockchain_Beginner": {
+        "course_name": "Blockchain",
+        "level": "Beginner",
+        "LearningPath": "Intro to Blockchain, Core Concepts, Advanced Blockchain Techniques, Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Blockchain_Intermediate": {
+        "course_name": "Blockchain",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Blockchain, Core Concepts, Advanced Blockchain Techniques, Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "C++_Advanced": {
+        "course_name": "C++",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "C++_Beginner": {
+        "course_name": "C++",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "C++_Intermediate": {
+        "course_name": "C++",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "CSS_Advanced": {
+        "course_name": "CSS",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "CSS_Beginner": {
+        "course_name": "CSS",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "CSS_Intermediate": {
+        "course_name": "CSS",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Cloud Computing_Advanced": {
+        "course_name": "Cloud Computing",
+        "level": "Advanced",
+        "LearningPath": "Intro to Cloud Computing, Core Concepts, Advanced Cloud Computing Techniques"
+    },
+    "Cloud Computing_Beginner": {
+        "course_name": "Cloud Computing",
+        "level": "Beginner",
+        "LearningPath": "Intro to Cloud Computing, Core Concepts, Advanced Cloud Computing Techniques"
+    },
+    "Cloud Computing_Intermediate": {
+        "course_name": "Cloud Computing",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Cloud Computing, Core Concepts, Advanced Cloud Computing Techniques"
+    },
+    "Cyber Security_Advanced": {
+        "course_name": "Cyber Security",
+        "level": "Advanced",
+        "LearningPath": "Risk Management, Compliance Standards, Cryptography, Advanced Threat Detection, Cyber Forensics"
+    },
+    "Cyber Security_Beginner": {
+        "course_name": "Cyber Security",
+        "level": "Beginner",
+        "LearningPath": "Cybersecurity Basics, Network Security, Firewalls, Encryption, Ethical Hacking"
+    },
+    "Cyber Security_Intermediate": {
+        "course_name": "Cyber Security",
+        "level": "Intermediate",
+        "LearningPath": "Threat Analysis, Vulnerability Assessment, Penetration Testing, Malware Analysis, Incident Response"
+    },
+    "Cybersecurity_Beginner": {
+        "course_name": "Cybersecurity",
+        "level": "Beginner",
+        "LearningPath": "Cybersecurity Basics, Network Security, Risk Management, Cryptography, Vulnerability Assessment, Penetration Testing"
+    },
+    "Data Engineering_Advanced": {
+        "course_name": "Data Engineering",
+        "level": "Advanced",
+        "LearningPath": "Intro to Data Engineering, Core Concepts, Advanced Data Engineering Techniques"
+    },
+    "Data Engineering_Beginner": {
+        "course_name": "Data Engineering",
+        "level": "Beginner",
+        "LearningPath": "Intro to Data Engineering, Core Concepts, Advanced Data Engineering Techniques"
+    },
+    "Data Engineering_Intermediate": {
+        "course_name": "Data Engineering",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Data Engineering, Core Concepts, Advanced Data Engineering Techniques"
+    },
+    "Data Science_Advanced": {
+        "course_name": "Data Science",
+        "level": "Advanced",
+        "LearningPath": "Feature Engineering, Neural Networks, Deep Learning, Model Optimization, Advanced Data Science Techniques, Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Data Science_Beginner": {
+        "course_name": "Data Science",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions, Introduction to Data Science, Python for Data Science, NumPy, Pandas, Matplotlib, Data Analysis"
+    },
+    "Data Science_Intermediate": {
+        "course_name": "Data Science",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control, Introduction to Data Science, NumPy, Pandas, Python for Data Analysis, Data Preprocessing, Statistics, Data Visualization, Machine Learning Algorithms, Supervised Learning, Unsupervised Learning, ML Models"
+    },
+    "Database Management_Advanced": {
+        "course_name": "Database Management",
+        "level": "Advanced",
+        "LearningPath": "Intro to Database Management, Core Concepts, Advanced Database Management Techniques"
+    },
+    "Database Management_Beginner": {
+        "course_name": "Database Management",
+        "level": "Beginner",
+        "LearningPath": "Intro to Database Management, Core Concepts, Advanced Database Management Techniques"
+    },
+    "Database Management_Intermediate": {
+        "course_name": "Database Management",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Database Management, Core Concepts, Advanced Database Management Techniques"
+    },
+    "DevOps_Advanced": {
+        "course_name": "DevOps",
+        "level": "Advanced",
+        "LearningPath": "Intro to DevOps, Core Concepts, Advanced DevOps Techniques"
+    },
+    "DevOps_Beginner": {
+        "course_name": "DevOps",
+        "level": "Beginner",
+        "LearningPath": "Intro to DevOps, Core Concepts, Advanced DevOps Techniques"
+    },
+    "DevOps_Intermediate": {
+        "course_name": "DevOps",
+        "level": "Intermediate",
+        "LearningPath": "Intro to DevOps, Core Concepts, Advanced DevOps Techniques"
+    },
+    "Digital Marketing_Advanced": {
+        "course_name": "Digital Marketing",
+        "level": "Advanced",
+        "LearningPath": "Intro to Digital Marketing, Core Concepts, Advanced Digital Marketing Techniques"
+    },
+    "Digital Marketing_Beginner": {
+        "course_name": "Digital Marketing",
+        "level": "Beginner",
+        "LearningPath": "Intro to Digital Marketing, Core Concepts, Advanced Digital Marketing Techniques"
+    },
+    "Digital Marketing_Intermediate": {
+        "course_name": "Digital Marketing",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Digital Marketing, Core Concepts, Advanced Digital Marketing Techniques"
+    },
+    "Django_Advanced": {
+        "course_name": "Django",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Django_Beginner": {
+        "course_name": "Django",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Django_Intermediate": {
+        "course_name": "Django",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Docker_Advanced": {
+        "course_name": "Docker",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability, Docker Basics, Containers, Images, Dockerfile, Volumes, Networking, Docker Compose, Orchestration"
+    },
+    "Docker_Beginner": {
+        "course_name": "Docker",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Docker_Intermediate": {
+        "course_name": "Docker",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Flask_Advanced": {
+        "course_name": "Flask",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Flask_Beginner": {
+        "course_name": "Flask",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Flask_Intermediate": {
+        "course_name": "Flask",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Flutter_Advanced": {
+        "course_name": "Flutter",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Flutter_Beginner": {
+        "course_name": "Flutter",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Flutter_Intermediate": {
+        "course_name": "Flutter",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Game Development_Advanced": {
+        "course_name": "Game Development",
+        "level": "Advanced",
+        "LearningPath": "Intro to Game Development, Core Concepts, Advanced Game Development Techniques"
+    },
+    "Game Development_Beginner": {
+        "course_name": "Game Development",
+        "level": "Beginner",
+        "LearningPath": "Intro to Game Development, Core Concepts, Advanced Game Development Techniques"
+    },
+    "Game Development_Intermediate": {
+        "course_name": "Game Development",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Game Development, Core Concepts, Advanced Game Development Techniques"
+    },
+    "Golang_Advanced": {
+        "course_name": "Golang",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Golang_Beginner": {
+        "course_name": "Golang",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Golang_Intermediate": {
+        "course_name": "Golang",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "HTML_Advanced": {
+        "course_name": "HTML",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "HTML_Beginner": {
+        "course_name": "HTML",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "HTML_Intermediate": {
+        "course_name": "HTML",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Internet of Things_Advanced": {
+        "course_name": "Internet of Things",
+        "level": "Advanced",
+        "LearningPath": "Intro to Internet of Things, Core Concepts, Advanced Internet of Things Techniques"
+    },
+    "Internet of Things_Beginner": {
+        "course_name": "Internet of Things",
+        "level": "Beginner",
+        "LearningPath": "Intro to Internet of Things, Core Concepts, Advanced Internet of Things Techniques"
+    },
+    "Internet of Things_Intermediate": {
+        "course_name": "Internet of Things",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Internet of Things, Core Concepts, Advanced Internet of Things Techniques"
+    },
+    "JavaScript_Advanced": {
+        "course_name": "JavaScript",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "JavaScript_Beginner": {
+        "course_name": "JavaScript",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "JavaScript_Intermediate": {
+        "course_name": "JavaScript",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control, JS Basics, DOM Manipulation, Event Handling, ES6+ Features, Promises, Advanced Asynchronous Programming"
+    },
+    "Keras_Advanced": {
+        "course_name": "Keras",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Keras_Beginner": {
+        "course_name": "Keras",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Keras_Intermediate": {
+        "course_name": "Keras",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Kotlin_Advanced": {
+        "course_name": "Kotlin",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Kotlin_Beginner": {
+        "course_name": "Kotlin",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Kotlin_Intermediate": {
+        "course_name": "Kotlin",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Kubernetes_Advanced": {
+        "course_name": "Kubernetes",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Kubernetes_Beginner": {
+        "course_name": "Kubernetes",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Kubernetes_Intermediate": {
+        "course_name": "Kubernetes",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Machine Learning_Advanced": {
+        "course_name": "Machine Learning",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability, Supervised Learning, Unsupervised Learning, Model Evaluation, Advanced ML Algorithms, Neural Networks, Deep Learning, Transfer Learning, Reinforcement Learning, Deployment"
+    },
+    "Machine Learning_Beginner": {
+        "course_name": "Machine Learning",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions, Intro to ML, Supervised Learning Basics, Linear Regression, Logistic Regression"
+    },
+    "Machine Learning_Intermediate": {
+        "course_name": "Machine Learning",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control, Feature Scaling, KNN, Decision Trees, SVM, Random Forest, Hyperparameter Tuning"
+    },
+    "Mobile Development_Advanced": {
+        "course_name": "Mobile Development",
+        "level": "Advanced",
+        "LearningPath": "Intro to Mobile Development, Core Concepts, Advanced Mobile Development Techniques"
+    },
+    "Mobile Development_Beginner": {
+        "course_name": "Mobile Development",
+        "level": "Beginner",
+        "LearningPath": "Intro to Mobile Development, Core Concepts, Advanced Mobile Development Techniques"
+    },
+    "Mobile Development_Intermediate": {
+        "course_name": "Mobile Development",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Mobile Development, Core Concepts, Advanced Mobile Development Techniques"
+    },
+    "Node.js_Advanced": {
+        "course_name": "Node.js",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Node.js_Beginner": {
+        "course_name": "Node.js",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Node.js_Intermediate": {
+        "course_name": "Node.js",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control, Introduction to Node.js, Express.js, Routing, Middleware, APIs, Authentication, Deployment"
+    },
+    "Python_Advanced": {
+        "course_name": "Python",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Python_Beginner": {
+        "course_name": "Python",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions, Introduction to Python, Variables, Functions, Modules, OOP, File Handling, Libraries"
+    },
+    "Python_Intermediate": {
+        "course_name": "Python",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Quantum Computing_Advanced": {
+        "course_name": "Quantum Computing",
+        "level": "Advanced",
+        "LearningPath": "Intro to Quantum Computing, Core Concepts, Advanced Quantum Computing Techniques"
+    },
+    "Quantum Computing_Beginner": {
+        "course_name": "Quantum Computing",
+        "level": "Beginner",
+        "LearningPath": "Intro to Quantum Computing, Core Concepts, Advanced Quantum Computing Techniques"
+    },
+    "Quantum Computing_Intermediate": {
+        "course_name": "Quantum Computing",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Quantum Computing, Core Concepts, Advanced Quantum Computing Techniques"
+    },
+    "React_Advanced": {
+        "course_name": "React",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability, JSX, Components, Props, State Management, Hooks, Context API, Routing, Performance Optimization"
+    },
+    "React_Beginner": {
+        "course_name": "React",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "React_Intermediate": {
+        "course_name": "React",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "React Native_Advanced": {
+        "course_name": "React Native",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "React Native_Beginner": {
+        "course_name": "React Native",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "React Native_Intermediate": {
+        "course_name": "React Native",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Ruby_Advanced": {
+        "course_name": "Ruby",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Ruby_Beginner": {
+        "course_name": "Ruby",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Ruby_Intermediate": {
+        "course_name": "Ruby",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Rust_Advanced": {
+        "course_name": "Rust",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Rust_Beginner": {
+        "course_name": "Rust",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Rust_Intermediate": {
+        "course_name": "Rust",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "SQL_Advanced": {
+        "course_name": "SQL",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "SQL_Beginner": {
+        "course_name": "SQL",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions, SQL Basics, Queries, Joins, Subqueries, Database Design, Indexes, Optimization Techniques"
+    },
+    "SQL_Intermediate": {
+        "course_name": "SQL",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Software Engineering_Advanced": {
+        "course_name": "Software Engineering",
+        "level": "Advanced",
+        "LearningPath": "Intro to Software Engineering, Core Concepts, Advanced Software Engineering Techniques"
+    },
+    "Software Engineering_Beginner": {
+        "course_name": "Software Engineering",
+        "level": "Beginner",
+        "LearningPath": "Intro to Software Engineering, Core Concepts, Advanced Software Engineering Techniques"
+    },
+    "Software Engineering_Intermediate": {
+        "course_name": "Software Engineering",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Software Engineering, Core Concepts, Advanced Software Engineering Techniques"
+    },
+    "Spring_Advanced": {
+        "course_name": "Spring",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Spring_Beginner": {
+        "course_name": "Spring",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Spring_Intermediate": {
+        "course_name": "Spring",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Swift_Advanced": {
+        "course_name": "Swift",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Swift_Beginner": {
+        "course_name": "Swift",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Swift_Intermediate": {
+        "course_name": "Swift",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "TensorFlow_Advanced": {
+        "course_name": "TensorFlow",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "TensorFlow_Beginner": {
+        "course_name": "TensorFlow",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "TensorFlow_Intermediate": {
+        "course_name": "TensorFlow",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "TypeScript_Advanced": {
+        "course_name": "TypeScript",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "TypeScript_Beginner": {
+        "course_name": "TypeScript",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "TypeScript_Intermediate": {
+        "course_name": "TypeScript",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "UI/UX Design_Advanced": {
+        "course_name": "UI/UX Design",
+        "level": "Advanced",
+        "LearningPath": "Intro to UI/UX Design, Core Concepts, Advanced UI/UX Design Techniques"
+    },
+    "UI/UX Design_Beginner": {
+        "course_name": "UI/UX Design",
+        "level": "Beginner",
+        "LearningPath": "Intro to UI/UX Design, Core Concepts, Advanced UI/UX Design Techniques"
+    },
+    "UI/UX Design_Intermediate": {
+        "course_name": "UI/UX Design",
+        "level": "Intermediate",
+        "LearningPath": "Intro to UI/UX Design, Core Concepts, Advanced UI/UX Design Techniques"
+    },
+    "Virtual Reality_Advanced": {
+        "course_name": "Virtual Reality",
+        "level": "Advanced",
+        "LearningPath": "Intro to Virtual Reality, Core Concepts, Advanced Virtual Reality Techniques"
+    },
+    "Virtual Reality_Beginner": {
+        "course_name": "Virtual Reality",
+        "level": "Beginner",
+        "LearningPath": "Intro to Virtual Reality, Core Concepts, Advanced Virtual Reality Techniques"
+    },
+    "Virtual Reality_Intermediate": {
+        "course_name": "Virtual Reality",
+        "level": "Intermediate",
+        "LearningPath": "Intro to Virtual Reality, Core Concepts, Advanced Virtual Reality Techniques"
+    },
+    "Vue.js_Advanced": {
+        "course_name": "Vue.js",
+        "level": "Advanced",
+        "LearningPath": "Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability"
+    },
+    "Vue.js_Beginner": {
+        "course_name": "Vue.js",
+        "level": "Beginner",
+        "LearningPath": "Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions"
+    },
+    "Vue.js_Intermediate": {
+        "course_name": "Vue.js",
+        "level": "Intermediate",
+        "LearningPath": "Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control"
+    },
+    "Web Development_Advanced": {
+        "course_name": "Web Development",
+        "level": "Advanced",
+        "LearningPath": "Full Stack Development, Web APIs, Web Security, Progressive Web Apps, Deployment"
+    },
+    "Web Development_Beginner": {
+        "course_name": "Web Development",
+        "level": "Beginner",
+        "LearningPath": "HTML Basics, CSS, JavaScript, Responsive Design, Version Control"
+    },
+    "Web Development_Intermediate": {
+        "course_name": "Web Development",
+        "level": "Intermediate",
+        "LearningPath": "Front-End Frameworks (React/Angular/Vue), Back-End Development (Node.js/PHP)"
+    }
+}

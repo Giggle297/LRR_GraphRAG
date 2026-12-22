@@ -1,0 +1,13 @@
+nodes:
+"course_name": "ASP.NET", (:course {course_id,name})
+"level": "Beginner", (:level {name})
+"knowledge": "Design Patterns",  (:knowledge {name})
+
+
+
+
+relations:
+
+
+
+

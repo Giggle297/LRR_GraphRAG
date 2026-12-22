@@ -1,0 +1,2466 @@
+{
+  "1": {
+    "entity_id": 1,
+    "entity_name": "AI Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 131,
+        "name": "Problem Solving"
+      }
+    ]
+  },
+  "2": {
+    "entity_id": 2,
+    "entity_name": "AI Ethics",
+    "predecessors": [
+      {
+        "id": 8,
+        "name": "Advanced AI Models"
+      }
+    ],
+    "successors": [
+      {
+        "id": 29,
+        "name": "Autonomous Systems"
+      }
+    ]
+  },
+  "3": {
+    "entity_id": 3,
+    "entity_name": "AI Planning",
+    "predecessors": [
+      {
+        "id": 119,
+        "name": "Natural Language Processing"
+      }
+    ],
+    "successors": [
+      {
+        "id": 139,
+        "name": "Reinforcement Learning"
+      }
+    ]
+  },
+  "4": {
+    "entity_id": 4,
+    "entity_name": "AI in Robotics",
+    "predecessors": [
+      {
+        "id": 29,
+        "name": "Autonomous Systems"
+      }
+    ],
+    "successors": []
+  },
+  "5": {
+    "entity_id": 5,
+    "entity_name": "API Integration",
+    "predecessors": [
+      {
+        "id": 64,
+        "name": "Error Handling"
+      }
+    ],
+    "successors": [
+      {
+        "id": 161,
+        "name": "Version Control"
+      }
+    ]
+  },
+  "6": {
+    "entity_id": 6,
+    "entity_name": "APIs",
+    "predecessors": [
+      {
+        "id": 115,
+        "name": "Middleware"
+      }
+    ],
+    "successors": [
+      {
+        "id": 28,
+        "name": "Authentication"
+      }
+    ]
+  },
+  "7": {
+    "entity_id": 7,
+    "entity_name": "AWS Fundamentals",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 78,
+        "name": "IAM"
+      }
+    ]
+  },
+  "8": {
+    "entity_id": 8,
+    "entity_name": "Advanced AI Models",
+    "predecessors": [
+      {
+        "id": 55,
+        "name": "Deep Neural Networks"
+      }
+    ],
+    "successors": [
+      {
+        "id": 2,
+        "name": "AI Ethics"
+      }
+    ]
+  },
+  "9": {
+    "entity_id": 9,
+    "entity_name": "Advanced Asynchronous Programming",
+    "predecessors": [
+      {
+        "id": 133,
+        "name": "Promises"
+      }
+    ],
+    "successors": []
+  },
+  "10": {
+    "entity_id": 10,
+    "entity_name": "Advanced Augmented Reality Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "11": {
+    "entity_id": 11,
+    "entity_name": "Advanced Big Data Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "12": {
+    "entity_id": 12,
+    "entity_name": "Advanced Blockchain Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "13": {
+    "entity_id": 13,
+    "entity_name": "Advanced Cloud Computing Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "14": {
+    "entity_id": 14,
+    "entity_name": "Advanced Data Engineering Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "15": {
+    "entity_id": 15,
+    "entity_name": "Advanced Data Science Techniques",
+    "predecessors": [
+      {
+        "id": 117,
+        "name": "Model Optimization"
+      }
+    ],
+    "successors": []
+  },
+  "16": {
+    "entity_id": 16,
+    "entity_name": "Advanced Database Management Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "17": {
+    "entity_id": 17,
+    "entity_name": "Advanced DevOps Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "18": {
+    "entity_id": 18,
+    "entity_name": "Advanced Digital Marketing Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "19": {
+    "entity_id": 19,
+    "entity_name": "Advanced Game Development Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "20": {
+    "entity_id": 20,
+    "entity_name": "Advanced Internet of Things Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "21": {
+    "entity_id": 21,
+    "entity_name": "Advanced ML Algorithms",
+    "predecessors": [
+      {
+        "id": 116,
+        "name": "Model Evaluation"
+      }
+    ],
+    "successors": [
+      {
+        "id": 122,
+        "name": "Neural Networks"
+      }
+    ]
+  },
+  "22": {
+    "entity_id": 22,
+    "entity_name": "Advanced Mobile Development Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "23": {
+    "entity_id": 23,
+    "entity_name": "Advanced Quantum Computing Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "24": {
+    "entity_id": 24,
+    "entity_name": "Advanced Software Engineering Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "25": {
+    "entity_id": 25,
+    "entity_name": "Advanced Threat Detection",
+    "predecessors": [
+      {
+        "id": 43,
+        "name": "Cryptography"
+      }
+    ],
+    "successors": [
+      {
+        "id": 44,
+        "name": "Cyber Forensics"
+      }
+    ]
+  },
+  "26": {
+    "entity_id": 26,
+    "entity_name": "Advanced UI/UX Design Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "27": {
+    "entity_id": 27,
+    "entity_name": "Advanced Virtual Reality Techniques",
+    "predecessors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ],
+    "successors": []
+  },
+  "28": {
+    "entity_id": 28,
+    "entity_name": "Authentication",
+    "predecessors": [
+      {
+        "id": 6,
+        "name": "APIs"
+      }
+    ],
+    "successors": [
+      {
+        "id": 56,
+        "name": "Deployment"
+      }
+    ]
+  },
+  "29": {
+    "entity_id": 29,
+    "entity_name": "Autonomous Systems",
+    "predecessors": [
+      {
+        "id": 2,
+        "name": "AI Ethics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 4,
+        "name": "AI in Robotics"
+      }
+    ]
+  },
+  "30": {
+    "entity_id": 30,
+    "entity_name": "Back-End Development (Node.js/PHP)",
+    "predecessors": [
+      {
+        "id": 72,
+        "name": "Front-End Frameworks (React/Angular/Vue)"
+      }
+    ],
+    "successors": []
+  },
+  "31": {
+    "entity_id": 31,
+    "entity_name": "Basic Functions",
+    "predecessors": [
+      {
+        "id": 41,
+        "name": "Control Flow"
+      }
+    ],
+    "successors": []
+  },
+  "32": {
+    "entity_id": 32,
+    "entity_name": "CSS",
+    "predecessors": [
+      {
+        "id": 75,
+        "name": "HTML Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 104,
+        "name": "JavaScript"
+      }
+    ]
+  },
+  "33": {
+    "entity_id": 33,
+    "entity_name": "CloudFormation",
+    "predecessors": [
+      {
+        "id": 107,
+        "name": "Lambda"
+      }
+    ],
+    "successors": [
+      {
+        "id": 149,
+        "name": "Serverless Architectures"
+      }
+    ]
+  },
+  "34": {
+    "entity_id": 34,
+    "entity_name": "Compliance Standards",
+    "predecessors": [
+      {
+        "id": 141,
+        "name": "Risk Management"
+      }
+    ],
+    "successors": [
+      {
+        "id": 43,
+        "name": "Cryptography"
+      }
+    ]
+  },
+  "35": {
+    "entity_id": 35,
+    "entity_name": "Components",
+    "predecessors": [
+      {
+        "id": 103,
+        "name": "JSX"
+      }
+    ],
+    "successors": [
+      {
+        "id": 134,
+        "name": "Props"
+      }
+    ]
+  },
+  "36": {
+    "entity_id": 36,
+    "entity_name": "Computer Vision",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 119,
+        "name": "Natural Language Processing"
+      }
+    ]
+  },
+  "37": {
+    "entity_id": 37,
+    "entity_name": "Concurrency",
+    "predecessors": [
+      {
+        "id": 57,
+        "name": "Design Patterns"
+      }
+    ],
+    "successors": [
+      {
+        "id": 126,
+        "name": "Optimization Techniques"
+      }
+    ]
+  },
+  "38": {
+    "entity_id": 38,
+    "entity_name": "Constraint Satisfaction Problems",
+    "predecessors": [
+      {
+        "id": 147,
+        "name": "Search Algorithms"
+      }
+    ],
+    "successors": []
+  },
+  "39": {
+    "entity_id": 39,
+    "entity_name": "Containers",
+    "predecessors": [
+      {
+        "id": 58,
+        "name": "Docker Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 79,
+        "name": "Images"
+      }
+    ]
+  },
+  "40": {
+    "entity_id": 40,
+    "entity_name": "Context API",
+    "predecessors": [
+      {
+        "id": 76,
+        "name": "Hooks"
+      }
+    ],
+    "successors": [
+      {
+        "id": 142,
+        "name": "Routing"
+      }
+    ]
+  },
+  "41": {
+    "entity_id": 41,
+    "entity_name": "Control Flow",
+    "predecessors": [
+      {
+        "id": 50,
+        "name": "Data Types"
+      }
+    ],
+    "successors": [
+      {
+        "id": 31,
+        "name": "Basic Functions"
+      }
+    ]
+  },
+  "42": {
+    "entity_id": 42,
+    "entity_name": "Core Concepts",
+    "predecessors": [
+      {
+        "id": 82,
+        "name": "Intro to Augmented Reality"
+      },
+      {
+        "id": 83,
+        "name": "Intro to Big Data"
+      },
+      {
+        "id": 84,
+        "name": "Intro to Blockchain"
+      },
+      {
+        "id": 85,
+        "name": "Intro to Cloud Computing"
+      },
+      {
+        "id": 86,
+        "name": "Intro to Data Engineering"
+      },
+      {
+        "id": 87,
+        "name": "Intro to Database Management"
+      },
+      {
+        "id": 88,
+        "name": "Intro to DevOps"
+      },
+      {
+        "id": 89,
+        "name": "Intro to Digital Marketing"
+      },
+      {
+        "id": 90,
+        "name": "Intro to Game Development"
+      },
+      {
+        "id": 91,
+        "name": "Intro to Internet of Things"
+      },
+      {
+        "id": 93,
+        "name": "Intro to Mobile Development"
+      },
+      {
+        "id": 94,
+        "name": "Intro to Quantum Computing"
+      },
+      {
+        "id": 95,
+        "name": "Intro to Software Engineering"
+      },
+      {
+        "id": 96,
+        "name": "Intro to UI/UX Design"
+      },
+      {
+        "id": 97,
+        "name": "Intro to Virtual Reality"
+      }
+    ],
+    "successors": [
+      {
+        "id": 10,
+        "name": "Advanced Augmented Reality Techniques"
+      },
+      {
+        "id": 11,
+        "name": "Advanced Big Data Techniques"
+      },
+      {
+        "id": 12,
+        "name": "Advanced Blockchain Techniques"
+      },
+      {
+        "id": 13,
+        "name": "Advanced Cloud Computing Techniques"
+      },
+      {
+        "id": 14,
+        "name": "Advanced Data Engineering Techniques"
+      },
+      {
+        "id": 16,
+        "name": "Advanced Database Management Techniques"
+      },
+      {
+        "id": 17,
+        "name": "Advanced DevOps Techniques"
+      },
+      {
+        "id": 18,
+        "name": "Advanced Digital Marketing Techniques"
+      },
+      {
+        "id": 19,
+        "name": "Advanced Game Development Techniques"
+      },
+      {
+        "id": 20,
+        "name": "Advanced Internet of Things Techniques"
+      },
+      {
+        "id": 22,
+        "name": "Advanced Mobile Development Techniques"
+      },
+      {
+        "id": 23,
+        "name": "Advanced Quantum Computing Techniques"
+      },
+      {
+        "id": 24,
+        "name": "Advanced Software Engineering Techniques"
+      },
+      {
+        "id": 26,
+        "name": "Advanced UI/UX Design Techniques"
+      },
+      {
+        "id": 27,
+        "name": "Advanced Virtual Reality Techniques"
+      }
+    ]
+  },
+  "43": {
+    "entity_id": 43,
+    "entity_name": "Cryptography",
+    "predecessors": [
+      {
+        "id": 34,
+        "name": "Compliance Standards"
+      },
+      {
+        "id": 141,
+        "name": "Risk Management"
+      }
+    ],
+    "successors": [
+      {
+        "id": 25,
+        "name": "Advanced Threat Detection"
+      },
+      {
+        "id": 163,
+        "name": "Vulnerability Assessment"
+      }
+    ]
+  },
+  "44": {
+    "entity_id": 44,
+    "entity_name": "Cyber Forensics",
+    "predecessors": [
+      {
+        "id": 25,
+        "name": "Advanced Threat Detection"
+      }
+    ],
+    "successors": []
+  },
+  "45": {
+    "entity_id": 45,
+    "entity_name": "Cybersecurity Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 120,
+        "name": "Network Security"
+      }
+    ]
+  },
+  "46": {
+    "entity_id": 46,
+    "entity_name": "DOM Manipulation",
+    "predecessors": [
+      {
+        "id": 102,
+        "name": "JS Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 66,
+        "name": "Event Handling"
+      }
+    ]
+  },
+  "47": {
+    "entity_id": 47,
+    "entity_name": "Data Analysis",
+    "predecessors": [
+      {
+        "id": 114,
+        "name": "Matplotlib"
+      }
+    ],
+    "successors": []
+  },
+  "48": {
+    "entity_id": 48,
+    "entity_name": "Data Preprocessing",
+    "predecessors": [
+      {
+        "id": 135,
+        "name": "Python for Data Analysis"
+      }
+    ],
+    "successors": [
+      {
+        "id": 151,
+        "name": "Statistics"
+      }
+    ]
+  },
+  "49": {
+    "entity_id": 49,
+    "entity_name": "Data Structures",
+    "predecessors": [
+      {
+        "id": 125,
+        "name": "Object-Oriented Programming"
+      }
+    ],
+    "successors": [
+      {
+        "id": 64,
+        "name": "Error Handling"
+      }
+    ]
+  },
+  "50": {
+    "entity_id": 50,
+    "entity_name": "Data Types",
+    "predecessors": [
+      {
+        "id": 157,
+        "name": "Understanding Syntax"
+      }
+    ],
+    "successors": [
+      {
+        "id": 41,
+        "name": "Control Flow"
+      }
+    ]
+  },
+  "51": {
+    "entity_id": 51,
+    "entity_name": "Data Visualization",
+    "predecessors": [
+      {
+        "id": 151,
+        "name": "Statistics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 112,
+        "name": "Machine Learning Algorithms"
+      }
+    ]
+  },
+  "52": {
+    "entity_id": 52,
+    "entity_name": "Database Design",
+    "predecessors": [
+      {
+        "id": 152,
+        "name": "Subqueries"
+      }
+    ],
+    "successors": [
+      {
+        "id": 81,
+        "name": "Indexes"
+      }
+    ]
+  },
+  "53": {
+    "entity_id": 53,
+    "entity_name": "Decision Trees",
+    "predecessors": [
+      {
+        "id": 106,
+        "name": "KNN"
+      }
+    ],
+    "successors": [
+      {
+        "id": 145,
+        "name": "SVM"
+      }
+    ]
+  },
+  "54": {
+    "entity_id": 54,
+    "entity_name": "Deep Learning",
+    "predecessors": [
+      {
+        "id": 122,
+        "name": "Neural Networks"
+      }
+    ],
+    "successors": [
+      {
+        "id": 117,
+        "name": "Model Optimization"
+      },
+      {
+        "id": 156,
+        "name": "Transfer Learning"
+      }
+    ]
+  },
+  "55": {
+    "entity_id": 55,
+    "entity_name": "Deep Neural Networks",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 8,
+        "name": "Advanced AI Models"
+      }
+    ]
+  },
+  "56": {
+    "entity_id": 56,
+    "entity_name": "Deployment",
+    "predecessors": [
+      {
+        "id": 28,
+        "name": "Authentication"
+      },
+      {
+        "id": 132,
+        "name": "Progressive Web Apps"
+      },
+      {
+        "id": 139,
+        "name": "Reinforcement Learning"
+      }
+    ],
+    "successors": []
+  },
+  "57": {
+    "entity_id": 57,
+    "entity_name": "Design Patterns",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 37,
+        "name": "Concurrency"
+      }
+    ]
+  },
+  "58": {
+    "entity_id": 58,
+    "entity_name": "Docker Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 39,
+        "name": "Containers"
+      }
+    ]
+  },
+  "59": {
+    "entity_id": 59,
+    "entity_name": "Docker Compose",
+    "predecessors": [
+      {
+        "id": 121,
+        "name": "Networking"
+      }
+    ],
+    "successors": [
+      {
+        "id": 127,
+        "name": "Orchestration"
+      }
+    ]
+  },
+  "60": {
+    "entity_id": 60,
+    "entity_name": "Dockerfile",
+    "predecessors": [
+      {
+        "id": 79,
+        "name": "Images"
+      }
+    ],
+    "successors": [
+      {
+        "id": 162,
+        "name": "Volumes"
+      }
+    ]
+  },
+  "61": {
+    "entity_id": 61,
+    "entity_name": "EC2",
+    "predecessors": [
+      {
+        "id": 78,
+        "name": "IAM"
+      }
+    ],
+    "successors": [
+      {
+        "id": 143,
+        "name": "S3"
+      }
+    ]
+  },
+  "62": {
+    "entity_id": 62,
+    "entity_name": "ES6+ Features",
+    "predecessors": [
+      {
+        "id": 66,
+        "name": "Event Handling"
+      }
+    ],
+    "successors": [
+      {
+        "id": 133,
+        "name": "Promises"
+      }
+    ]
+  },
+  "63": {
+    "entity_id": 63,
+    "entity_name": "Encryption",
+    "predecessors": [
+      {
+        "id": 71,
+        "name": "Firewalls"
+      }
+    ],
+    "successors": [
+      {
+        "id": 65,
+        "name": "Ethical Hacking"
+      }
+    ]
+  },
+  "64": {
+    "entity_id": 64,
+    "entity_name": "Error Handling",
+    "predecessors": [
+      {
+        "id": 49,
+        "name": "Data Structures"
+      }
+    ],
+    "successors": [
+      {
+        "id": 5,
+        "name": "API Integration"
+      }
+    ]
+  },
+  "65": {
+    "entity_id": 65,
+    "entity_name": "Ethical Hacking",
+    "predecessors": [
+      {
+        "id": 63,
+        "name": "Encryption"
+      }
+    ],
+    "successors": []
+  },
+  "66": {
+    "entity_id": 66,
+    "entity_name": "Event Handling",
+    "predecessors": [
+      {
+        "id": 46,
+        "name": "DOM Manipulation"
+      }
+    ],
+    "successors": [
+      {
+        "id": 62,
+        "name": "ES6+ Features"
+      }
+    ]
+  },
+  "67": {
+    "entity_id": 67,
+    "entity_name": "Express.js",
+    "predecessors": [
+      {
+        "id": 100,
+        "name": "Introduction to Node.js"
+      }
+    ],
+    "successors": [
+      {
+        "id": 142,
+        "name": "Routing"
+      }
+    ]
+  },
+  "68": {
+    "entity_id": 68,
+    "entity_name": "Feature Engineering",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 122,
+        "name": "Neural Networks"
+      }
+    ]
+  },
+  "69": {
+    "entity_id": 69,
+    "entity_name": "Feature Scaling",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 106,
+        "name": "KNN"
+      }
+    ]
+  },
+  "70": {
+    "entity_id": 70,
+    "entity_name": "File Handling",
+    "predecessors": [
+      {
+        "id": 124,
+        "name": "OOP"
+      }
+    ],
+    "successors": [
+      {
+        "id": 108,
+        "name": "Libraries"
+      }
+    ]
+  },
+  "71": {
+    "entity_id": 71,
+    "entity_name": "Firewalls",
+    "predecessors": [
+      {
+        "id": 120,
+        "name": "Network Security"
+      }
+    ],
+    "successors": [
+      {
+        "id": 63,
+        "name": "Encryption"
+      }
+    ]
+  },
+  "72": {
+    "entity_id": 72,
+    "entity_name": "Front-End Frameworks (React/Angular/Vue)",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 30,
+        "name": "Back-End Development (Node.js/PHP)"
+      }
+    ]
+  },
+  "73": {
+    "entity_id": 73,
+    "entity_name": "Full Stack Development",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 164,
+        "name": "Web APIs"
+      }
+    ]
+  },
+  "74": {
+    "entity_id": 74,
+    "entity_name": "Functions",
+    "predecessors": [
+      {
+        "id": 160,
+        "name": "Variables"
+      }
+    ],
+    "successors": [
+      {
+        "id": 118,
+        "name": "Modules"
+      }
+    ]
+  },
+  "75": {
+    "entity_id": 75,
+    "entity_name": "HTML Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 32,
+        "name": "CSS"
+      }
+    ]
+  },
+  "76": {
+    "entity_id": 76,
+    "entity_name": "Hooks",
+    "predecessors": [
+      {
+        "id": 150,
+        "name": "State Management"
+      }
+    ],
+    "successors": [
+      {
+        "id": 40,
+        "name": "Context API"
+      }
+    ]
+  },
+  "77": {
+    "entity_id": 77,
+    "entity_name": "Hyperparameter Tuning",
+    "predecessors": [
+      {
+        "id": 138,
+        "name": "Random Forest"
+      }
+    ],
+    "successors": []
+  },
+  "78": {
+    "entity_id": 78,
+    "entity_name": "IAM",
+    "predecessors": [
+      {
+        "id": 7,
+        "name": "AWS Fundamentals"
+      }
+    ],
+    "successors": [
+      {
+        "id": 61,
+        "name": "EC2"
+      }
+    ]
+  },
+  "79": {
+    "entity_id": 79,
+    "entity_name": "Images",
+    "predecessors": [
+      {
+        "id": 39,
+        "name": "Containers"
+      }
+    ],
+    "successors": [
+      {
+        "id": 60,
+        "name": "Dockerfile"
+      }
+    ]
+  },
+  "80": {
+    "entity_id": 80,
+    "entity_name": "Incident Response",
+    "predecessors": [
+      {
+        "id": 113,
+        "name": "Malware Analysis"
+      }
+    ],
+    "successors": []
+  },
+  "81": {
+    "entity_id": 81,
+    "entity_name": "Indexes",
+    "predecessors": [
+      {
+        "id": 52,
+        "name": "Database Design"
+      }
+    ],
+    "successors": [
+      {
+        "id": 126,
+        "name": "Optimization Techniques"
+      }
+    ]
+  },
+  "82": {
+    "entity_id": 82,
+    "entity_name": "Intro to Augmented Reality",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "83": {
+    "entity_id": 83,
+    "entity_name": "Intro to Big Data",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "84": {
+    "entity_id": 84,
+    "entity_name": "Intro to Blockchain",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "85": {
+    "entity_id": 85,
+    "entity_name": "Intro to Cloud Computing",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "86": {
+    "entity_id": 86,
+    "entity_name": "Intro to Data Engineering",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "87": {
+    "entity_id": 87,
+    "entity_name": "Intro to Database Management",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "88": {
+    "entity_id": 88,
+    "entity_name": "Intro to DevOps",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "89": {
+    "entity_id": 89,
+    "entity_name": "Intro to Digital Marketing",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "90": {
+    "entity_id": 90,
+    "entity_name": "Intro to Game Development",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "91": {
+    "entity_id": 91,
+    "entity_name": "Intro to Internet of Things",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "92": {
+    "entity_id": 92,
+    "entity_name": "Intro to ML",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 154,
+        "name": "Supervised Learning Basics"
+      }
+    ]
+  },
+  "93": {
+    "entity_id": 93,
+    "entity_name": "Intro to Mobile Development",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "94": {
+    "entity_id": 94,
+    "entity_name": "Intro to Quantum Computing",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "95": {
+    "entity_id": 95,
+    "entity_name": "Intro to Software Engineering",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "96": {
+    "entity_id": 96,
+    "entity_name": "Intro to UI/UX Design",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "97": {
+    "entity_id": 97,
+    "entity_name": "Intro to Virtual Reality",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 42,
+        "name": "Core Concepts"
+      }
+    ]
+  },
+  "98": {
+    "entity_id": 98,
+    "entity_name": "Introduction to Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 157,
+        "name": "Understanding Syntax"
+      }
+    ]
+  },
+  "99": {
+    "entity_id": 99,
+    "entity_name": "Introduction to Data Science",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 123,
+        "name": "NumPy"
+      },
+      {
+        "id": 136,
+        "name": "Python for Data Science"
+      }
+    ]
+  },
+  "100": {
+    "entity_id": 100,
+    "entity_name": "Introduction to Node.js",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 67,
+        "name": "Express.js"
+      }
+    ]
+  },
+  "101": {
+    "entity_id": 101,
+    "entity_name": "Introduction to Python",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 160,
+        "name": "Variables"
+      }
+    ]
+  },
+  "102": {
+    "entity_id": 102,
+    "entity_name": "JS Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 46,
+        "name": "DOM Manipulation"
+      }
+    ]
+  },
+  "103": {
+    "entity_id": 103,
+    "entity_name": "JSX",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 35,
+        "name": "Components"
+      }
+    ]
+  },
+  "104": {
+    "entity_id": 104,
+    "entity_name": "JavaScript",
+    "predecessors": [
+      {
+        "id": 32,
+        "name": "CSS"
+      }
+    ],
+    "successors": [
+      {
+        "id": 140,
+        "name": "Responsive Design"
+      }
+    ]
+  },
+  "105": {
+    "entity_id": 105,
+    "entity_name": "Joins",
+    "predecessors": [
+      {
+        "id": 137,
+        "name": "Queries"
+      }
+    ],
+    "successors": [
+      {
+        "id": 152,
+        "name": "Subqueries"
+      }
+    ]
+  },
+  "106": {
+    "entity_id": 106,
+    "entity_name": "KNN",
+    "predecessors": [
+      {
+        "id": 69,
+        "name": "Feature Scaling"
+      }
+    ],
+    "successors": [
+      {
+        "id": 53,
+        "name": "Decision Trees"
+      }
+    ]
+  },
+  "107": {
+    "entity_id": 107,
+    "entity_name": "Lambda",
+    "predecessors": [
+      {
+        "id": 159,
+        "name": "VPC"
+      }
+    ],
+    "successors": [
+      {
+        "id": 33,
+        "name": "CloudFormation"
+      }
+    ]
+  },
+  "108": {
+    "entity_id": 108,
+    "entity_name": "Libraries",
+    "predecessors": [
+      {
+        "id": 70,
+        "name": "File Handling"
+      }
+    ],
+    "successors": []
+  },
+  "109": {
+    "entity_id": 109,
+    "entity_name": "Linear Regression",
+    "predecessors": [
+      {
+        "id": 154,
+        "name": "Supervised Learning Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 110,
+        "name": "Logistic Regression"
+      }
+    ]
+  },
+  "110": {
+    "entity_id": 110,
+    "entity_name": "Logistic Regression",
+    "predecessors": [
+      {
+        "id": 109,
+        "name": "Linear Regression"
+      }
+    ],
+    "successors": []
+  },
+  "111": {
+    "entity_id": 111,
+    "entity_name": "ML Models",
+    "predecessors": [
+      {
+        "id": 158,
+        "name": "Unsupervised Learning"
+      }
+    ],
+    "successors": []
+  },
+  "112": {
+    "entity_id": 112,
+    "entity_name": "Machine Learning Algorithms",
+    "predecessors": [
+      {
+        "id": 51,
+        "name": "Data Visualization"
+      }
+    ],
+    "successors": [
+      {
+        "id": 153,
+        "name": "Supervised Learning"
+      }
+    ]
+  },
+  "113": {
+    "entity_id": 113,
+    "entity_name": "Malware Analysis",
+    "predecessors": [
+      {
+        "id": 129,
+        "name": "Penetration Testing"
+      }
+    ],
+    "successors": [
+      {
+        "id": 80,
+        "name": "Incident Response"
+      }
+    ]
+  },
+  "114": {
+    "entity_id": 114,
+    "entity_name": "Matplotlib",
+    "predecessors": [
+      {
+        "id": 128,
+        "name": "Pandas"
+      }
+    ],
+    "successors": [
+      {
+        "id": 47,
+        "name": "Data Analysis"
+      }
+    ]
+  },
+  "115": {
+    "entity_id": 115,
+    "entity_name": "Middleware",
+    "predecessors": [
+      {
+        "id": 142,
+        "name": "Routing"
+      }
+    ],
+    "successors": [
+      {
+        "id": 6,
+        "name": "APIs"
+      }
+    ]
+  },
+  "116": {
+    "entity_id": 116,
+    "entity_name": "Model Evaluation",
+    "predecessors": [
+      {
+        "id": 158,
+        "name": "Unsupervised Learning"
+      }
+    ],
+    "successors": [
+      {
+        "id": 21,
+        "name": "Advanced ML Algorithms"
+      }
+    ]
+  },
+  "117": {
+    "entity_id": 117,
+    "entity_name": "Model Optimization",
+    "predecessors": [
+      {
+        "id": 54,
+        "name": "Deep Learning"
+      }
+    ],
+    "successors": [
+      {
+        "id": 15,
+        "name": "Advanced Data Science Techniques"
+      }
+    ]
+  },
+  "118": {
+    "entity_id": 118,
+    "entity_name": "Modules",
+    "predecessors": [
+      {
+        "id": 74,
+        "name": "Functions"
+      }
+    ],
+    "successors": [
+      {
+        "id": 124,
+        "name": "OOP"
+      }
+    ]
+  },
+  "119": {
+    "entity_id": 119,
+    "entity_name": "Natural Language Processing",
+    "predecessors": [
+      {
+        "id": 36,
+        "name": "Computer Vision"
+      }
+    ],
+    "successors": [
+      {
+        "id": 3,
+        "name": "AI Planning"
+      }
+    ]
+  },
+  "120": {
+    "entity_id": 120,
+    "entity_name": "Network Security",
+    "predecessors": [
+      {
+        "id": 45,
+        "name": "Cybersecurity Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 71,
+        "name": "Firewalls"
+      },
+      {
+        "id": 141,
+        "name": "Risk Management"
+      }
+    ]
+  },
+  "121": {
+    "entity_id": 121,
+    "entity_name": "Networking",
+    "predecessors": [
+      {
+        "id": 162,
+        "name": "Volumes"
+      }
+    ],
+    "successors": [
+      {
+        "id": 59,
+        "name": "Docker Compose"
+      }
+    ]
+  },
+  "122": {
+    "entity_id": 122,
+    "entity_name": "Neural Networks",
+    "predecessors": [
+      {
+        "id": 21,
+        "name": "Advanced ML Algorithms"
+      },
+      {
+        "id": 68,
+        "name": "Feature Engineering"
+      }
+    ],
+    "successors": [
+      {
+        "id": 54,
+        "name": "Deep Learning"
+      }
+    ]
+  },
+  "123": {
+    "entity_id": 123,
+    "entity_name": "NumPy",
+    "predecessors": [
+      {
+        "id": 99,
+        "name": "Introduction to Data Science"
+      },
+      {
+        "id": 136,
+        "name": "Python for Data Science"
+      }
+    ],
+    "successors": [
+      {
+        "id": 128,
+        "name": "Pandas"
+      }
+    ]
+  },
+  "124": {
+    "entity_id": 124,
+    "entity_name": "OOP",
+    "predecessors": [
+      {
+        "id": 118,
+        "name": "Modules"
+      }
+    ],
+    "successors": [
+      {
+        "id": 70,
+        "name": "File Handling"
+      }
+    ]
+  },
+  "125": {
+    "entity_id": 125,
+    "entity_name": "Object-Oriented Programming",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 49,
+        "name": "Data Structures"
+      }
+    ]
+  },
+  "126": {
+    "entity_id": 126,
+    "entity_name": "Optimization Techniques",
+    "predecessors": [
+      {
+        "id": 37,
+        "name": "Concurrency"
+      },
+      {
+        "id": 81,
+        "name": "Indexes"
+      }
+    ],
+    "successors": [
+      {
+        "id": 148,
+        "name": "Security Best Practices"
+      }
+    ]
+  },
+  "127": {
+    "entity_id": 127,
+    "entity_name": "Orchestration",
+    "predecessors": [
+      {
+        "id": 59,
+        "name": "Docker Compose"
+      }
+    ],
+    "successors": []
+  },
+  "128": {
+    "entity_id": 128,
+    "entity_name": "Pandas",
+    "predecessors": [
+      {
+        "id": 123,
+        "name": "NumPy"
+      }
+    ],
+    "successors": [
+      {
+        "id": 114,
+        "name": "Matplotlib"
+      },
+      {
+        "id": 135,
+        "name": "Python for Data Analysis"
+      }
+    ]
+  },
+  "129": {
+    "entity_id": 129,
+    "entity_name": "Penetration Testing",
+    "predecessors": [
+      {
+        "id": 163,
+        "name": "Vulnerability Assessment"
+      }
+    ],
+    "successors": [
+      {
+        "id": 113,
+        "name": "Malware Analysis"
+      }
+    ]
+  },
+  "130": {
+    "entity_id": 130,
+    "entity_name": "Performance Optimization",
+    "predecessors": [
+      {
+        "id": 142,
+        "name": "Routing"
+      }
+    ],
+    "successors": []
+  },
+  "131": {
+    "entity_id": 131,
+    "entity_name": "Problem Solving",
+    "predecessors": [
+      {
+        "id": 1,
+        "name": "AI Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 147,
+        "name": "Search Algorithms"
+      }
+    ]
+  },
+  "132": {
+    "entity_id": 132,
+    "entity_name": "Progressive Web Apps",
+    "predecessors": [
+      {
+        "id": 165,
+        "name": "Web Security"
+      }
+    ],
+    "successors": [
+      {
+        "id": 56,
+        "name": "Deployment"
+      }
+    ]
+  },
+  "133": {
+    "entity_id": 133,
+    "entity_name": "Promises",
+    "predecessors": [
+      {
+        "id": 62,
+        "name": "ES6+ Features"
+      }
+    ],
+    "successors": [
+      {
+        "id": 9,
+        "name": "Advanced Asynchronous Programming"
+      }
+    ]
+  },
+  "134": {
+    "entity_id": 134,
+    "entity_name": "Props",
+    "predecessors": [
+      {
+        "id": 35,
+        "name": "Components"
+      }
+    ],
+    "successors": [
+      {
+        "id": 150,
+        "name": "State Management"
+      }
+    ]
+  },
+  "135": {
+    "entity_id": 135,
+    "entity_name": "Python for Data Analysis",
+    "predecessors": [
+      {
+        "id": 128,
+        "name": "Pandas"
+      }
+    ],
+    "successors": [
+      {
+        "id": 48,
+        "name": "Data Preprocessing"
+      }
+    ]
+  },
+  "136": {
+    "entity_id": 136,
+    "entity_name": "Python for Data Science",
+    "predecessors": [
+      {
+        "id": 99,
+        "name": "Introduction to Data Science"
+      }
+    ],
+    "successors": [
+      {
+        "id": 123,
+        "name": "NumPy"
+      }
+    ]
+  },
+  "137": {
+    "entity_id": 137,
+    "entity_name": "Queries",
+    "predecessors": [
+      {
+        "id": 144,
+        "name": "SQL Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 105,
+        "name": "Joins"
+      }
+    ]
+  },
+  "138": {
+    "entity_id": 138,
+    "entity_name": "Random Forest",
+    "predecessors": [
+      {
+        "id": 145,
+        "name": "SVM"
+      }
+    ],
+    "successors": [
+      {
+        "id": 77,
+        "name": "Hyperparameter Tuning"
+      }
+    ]
+  },
+  "139": {
+    "entity_id": 139,
+    "entity_name": "Reinforcement Learning",
+    "predecessors": [
+      {
+        "id": 3,
+        "name": "AI Planning"
+      },
+      {
+        "id": 156,
+        "name": "Transfer Learning"
+      }
+    ],
+    "successors": [
+      {
+        "id": 56,
+        "name": "Deployment"
+      }
+    ]
+  },
+  "140": {
+    "entity_id": 140,
+    "entity_name": "Responsive Design",
+    "predecessors": [
+      {
+        "id": 104,
+        "name": "JavaScript"
+      }
+    ],
+    "successors": [
+      {
+        "id": 161,
+        "name": "Version Control"
+      }
+    ]
+  },
+  "141": {
+    "entity_id": 141,
+    "entity_name": "Risk Management",
+    "predecessors": [
+      {
+        "id": 120,
+        "name": "Network Security"
+      }
+    ],
+    "successors": [
+      {
+        "id": 34,
+        "name": "Compliance Standards"
+      },
+      {
+        "id": 43,
+        "name": "Cryptography"
+      }
+    ]
+  },
+  "142": {
+    "entity_id": 142,
+    "entity_name": "Routing",
+    "predecessors": [
+      {
+        "id": 40,
+        "name": "Context API"
+      },
+      {
+        "id": 67,
+        "name": "Express.js"
+      }
+    ],
+    "successors": [
+      {
+        "id": 115,
+        "name": "Middleware"
+      },
+      {
+        "id": 130,
+        "name": "Performance Optimization"
+      }
+    ]
+  },
+  "143": {
+    "entity_id": 143,
+    "entity_name": "S3",
+    "predecessors": [
+      {
+        "id": 61,
+        "name": "EC2"
+      }
+    ],
+    "successors": [
+      {
+        "id": 159,
+        "name": "VPC"
+      }
+    ]
+  },
+  "144": {
+    "entity_id": 144,
+    "entity_name": "SQL Basics",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 137,
+        "name": "Queries"
+      }
+    ]
+  },
+  "145": {
+    "entity_id": 145,
+    "entity_name": "SVM",
+    "predecessors": [
+      {
+        "id": 53,
+        "name": "Decision Trees"
+      }
+    ],
+    "successors": [
+      {
+        "id": 138,
+        "name": "Random Forest"
+      }
+    ]
+  },
+  "146": {
+    "entity_id": 146,
+    "entity_name": "Scalability",
+    "predecessors": [
+      {
+        "id": 148,
+        "name": "Security Best Practices"
+      }
+    ],
+    "successors": []
+  },
+  "147": {
+    "entity_id": 147,
+    "entity_name": "Search Algorithms",
+    "predecessors": [
+      {
+        "id": 131,
+        "name": "Problem Solving"
+      }
+    ],
+    "successors": [
+      {
+        "id": 38,
+        "name": "Constraint Satisfaction Problems"
+      }
+    ]
+  },
+  "148": {
+    "entity_id": 148,
+    "entity_name": "Security Best Practices",
+    "predecessors": [
+      {
+        "id": 126,
+        "name": "Optimization Techniques"
+      }
+    ],
+    "successors": [
+      {
+        "id": 146,
+        "name": "Scalability"
+      }
+    ]
+  },
+  "149": {
+    "entity_id": 149,
+    "entity_name": "Serverless Architectures",
+    "predecessors": [
+      {
+        "id": 33,
+        "name": "CloudFormation"
+      }
+    ],
+    "successors": []
+  },
+  "150": {
+    "entity_id": 150,
+    "entity_name": "State Management",
+    "predecessors": [
+      {
+        "id": 134,
+        "name": "Props"
+      }
+    ],
+    "successors": [
+      {
+        "id": 76,
+        "name": "Hooks"
+      }
+    ]
+  },
+  "151": {
+    "entity_id": 151,
+    "entity_name": "Statistics",
+    "predecessors": [
+      {
+        "id": 48,
+        "name": "Data Preprocessing"
+      }
+    ],
+    "successors": [
+      {
+        "id": 51,
+        "name": "Data Visualization"
+      }
+    ]
+  },
+  "152": {
+    "entity_id": 152,
+    "entity_name": "Subqueries",
+    "predecessors": [
+      {
+        "id": 105,
+        "name": "Joins"
+      }
+    ],
+    "successors": [
+      {
+        "id": 52,
+        "name": "Database Design"
+      }
+    ]
+  },
+  "153": {
+    "entity_id": 153,
+    "entity_name": "Supervised Learning",
+    "predecessors": [
+      {
+        "id": 112,
+        "name": "Machine Learning Algorithms"
+      }
+    ],
+    "successors": [
+      {
+        "id": 158,
+        "name": "Unsupervised Learning"
+      }
+    ]
+  },
+  "154": {
+    "entity_id": 154,
+    "entity_name": "Supervised Learning Basics",
+    "predecessors": [
+      {
+        "id": 92,
+        "name": "Intro to ML"
+      }
+    ],
+    "successors": [
+      {
+        "id": 109,
+        "name": "Linear Regression"
+      }
+    ]
+  },
+  "155": {
+    "entity_id": 155,
+    "entity_name": "Threat Analysis",
+    "predecessors": [],
+    "successors": [
+      {
+        "id": 163,
+        "name": "Vulnerability Assessment"
+      }
+    ]
+  },
+  "156": {
+    "entity_id": 156,
+    "entity_name": "Transfer Learning",
+    "predecessors": [
+      {
+        "id": 54,
+        "name": "Deep Learning"
+      }
+    ],
+    "successors": [
+      {
+        "id": 139,
+        "name": "Reinforcement Learning"
+      }
+    ]
+  },
+  "157": {
+    "entity_id": 157,
+    "entity_name": "Understanding Syntax",
+    "predecessors": [
+      {
+        "id": 98,
+        "name": "Introduction to Basics"
+      }
+    ],
+    "successors": [
+      {
+        "id": 50,
+        "name": "Data Types"
+      }
+    ]
+  },
+  "158": {
+    "entity_id": 158,
+    "entity_name": "Unsupervised Learning",
+    "predecessors": [
+      {
+        "id": 153,
+        "name": "Supervised Learning"
+      }
+    ],
+    "successors": [
+      {
+        "id": 111,
+        "name": "ML Models"
+      },
+      {
+        "id": 116,
+        "name": "Model Evaluation"
+      }
+    ]
+  },
+  "159": {
+    "entity_id": 159,
+    "entity_name": "VPC",
+    "predecessors": [
+      {
+        "id": 143,
+        "name": "S3"
+      }
+    ],
+    "successors": [
+      {
+        "id": 107,
+        "name": "Lambda"
+      }
+    ]
+  },
+  "160": {
+    "entity_id": 160,
+    "entity_name": "Variables",
+    "predecessors": [
+      {
+        "id": 101,
+        "name": "Introduction to Python"
+      }
+    ],
+    "successors": [
+      {
+        "id": 74,
+        "name": "Functions"
+      }
+    ]
+  },
+  "161": {
+    "entity_id": 161,
+    "entity_name": "Version Control",
+    "predecessors": [
+      {
+        "id": 5,
+        "name": "API Integration"
+      },
+      {
+        "id": 140,
+        "name": "Responsive Design"
+      }
+    ],
+    "successors": []
+  },
+  "162": {
+    "entity_id": 162,
+    "entity_name": "Volumes",
+    "predecessors": [
+      {
+        "id": 60,
+        "name": "Dockerfile"
+      }
+    ],
+    "successors": [
+      {
+        "id": 121,
+        "name": "Networking"
+      }
+    ]
+  },
+  "163": {
+    "entity_id": 163,
+    "entity_name": "Vulnerability Assessment",
+    "predecessors": [
+      {
+        "id": 43,
+        "name": "Cryptography"
+      },
+      {
+        "id": 155,
+        "name": "Threat Analysis"
+      }
+    ],
+    "successors": [
+      {
+        "id": 129,
+        "name": "Penetration Testing"
+      }
+    ]
+  },
+  "164": {
+    "entity_id": 164,
+    "entity_name": "Web APIs",
+    "predecessors": [
+      {
+        "id": 73,
+        "name": "Full Stack Development"
+      }
+    ],
+    "successors": [
+      {
+        "id": 165,
+        "name": "Web Security"
+      }
+    ]
+  },
+  "165": {
+    "entity_id": 165,
+    "entity_name": "Web Security",
+    "predecessors": [
+      {
+        "id": 164,
+        "name": "Web APIs"
+      }
+    ],
+    "successors": [
+      {
+        "id": 132,
+        "name": "Progressive Web Apps"
+      }
+    ]
+  }
+}

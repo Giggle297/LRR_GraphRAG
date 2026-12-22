@@ -1,0 +1,22 @@
+import neo4j
+import logging
+logging.basicConfig(level=logging.INFO,format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+
+from configuration import config
+from langchain_neo4j import Neo4jGraph
+from langchain_huggingface import HuggingFaceEmbeddings
+
+
+neo4j_driver  = neo4j.GraphDatabase.driver(uri=config.NEO4J_CONFIG["uri"], auth=(config.NEO4J_CONFIG['user'], config.NEO4J_CONFIG['password']))
+
+neo4j_schema = Neo4jGraph(
+            url=config.NEO4J_CONFIG["uri"],
+            username=config.NEO4J_CONFIG['user'],
+            password=config.NEO4J_CONFIG['password'],
+            database="neo4j"
+        ).get_schema
+
+embedding_model = HuggingFaceEmbeddings(
+                model_name = str(config.EMBEDDING_MODEL_PATH),
+                model_kwargs = {"device": "cuda"}
+                )  # 需要下载带cuda版本的torch

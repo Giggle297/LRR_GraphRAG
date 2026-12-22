@@ -1,0 +1,41 @@
+AI Basics, Problem Solving, Search Algorithms, Constraint Satisfaction Problems
+AWS Fundamentals, IAM, EC2, S3, VPC, Lambda, CloudFormation, Serverless Architectures
+Computer Vision, Natural Language Processing, AI Planning, Reinforcement Learning
+Cybersecurity Basics, Network Security, Firewalls, Encryption, Ethical Hacking
+Cybersecurity Basics, Network Security, Risk Management, Cryptography, Vulnerability Assessment, Penetration Testing
+Deep Neural Networks, Advanced AI Models, AI Ethics, Autonomous Systems, AI in Robotics
+Design Patterns, Concurrency, Optimization Techniques, Security Best Practices, Scalability
+Docker Basics, Containers, Images, Dockerfile, Volumes, Networking, Docker Compose, Orchestration
+Feature Engineering, Neural Networks, Deep Learning, Model Optimization, Advanced Data Science Techniques
+Feature Scaling, KNN, Decision Trees, SVM, Random Forest, Hyperparameter Tuning
+Front-End Frameworks (React/Angular/Vue), Back-End Development (Node.js/PHP)
+Full Stack Development, Web APIs, Web Security, Progressive Web Apps, Deployment
+HTML Basics, CSS, JavaScript, Responsive Design, Version Control
+Intro to Augmented Reality, Core Concepts, Advanced Augmented Reality Techniques
+Intro to Big Data, Core Concepts, Advanced Big Data Techniques
+Intro to Blockchain, Core Concepts, Advanced Blockchain Techniques
+Intro to Cloud Computing, Core Concepts, Advanced Cloud Computing Techniques
+Intro to Data Engineering, Core Concepts, Advanced Data Engineering Techniques
+Intro to Database Management, Core Concepts, Advanced Database Management Techniques
+Intro to DevOps, Core Concepts, Advanced DevOps Techniques
+Intro to Digital Marketing, Core Concepts, Advanced Digital Marketing Techniques
+Intro to Game Development, Core Concepts, Advanced Game Development Techniques
+Intro to Internet of Things, Core Concepts, Advanced Internet of Things Techniques
+Intro to ML, Supervised Learning Basics, Linear Regression, Logistic Regression
+Intro to Mobile Development, Core Concepts, Advanced Mobile Development Techniques
+Intro to Quantum Computing, Core Concepts, Advanced Quantum Computing Techniques
+Intro to Software Engineering, Core Concepts, Advanced Software Engineering Techniques
+Intro to UI/UX Design, Core Concepts, Advanced UI/UX Design Techniques
+Intro to Virtual Reality, Core Concepts, Advanced Virtual Reality Techniques
+Introduction to Basics, Understanding Syntax, Data Types, Control Flow, Basic Functions
+Introduction to Data Science, NumPy, Pandas, Python for Data Analysis, Data Preprocessing, Statistics, Data Visualization, Machine Learning Algorithms, Supervised Learning, Unsupervised Learning, ML Models
+Introduction to Data Science, Python for Data Science, NumPy, Pandas, Matplotlib, Data Analysis
+Introduction to Node.js, Express.js, Routing, Middleware, APIs, Authentication, Deployment
+Introduction to Python, Variables, Functions, Modules, OOP, File Handling, Libraries
+JS Basics, DOM Manipulation, Event Handling, ES6+ Features, Promises, Advanced Asynchronous Programming
+JSX, Components, Props, State Management, Hooks, Context API, Routing, Performance Optimization
+Object-Oriented Programming, Data Structures, Error Handling, API Integration, Version Control
+Risk Management, Compliance Standards, Cryptography, Advanced Threat Detection, Cyber Forensics
+SQL Basics, Queries, Joins, Subqueries, Database Design, Indexes, Optimization Techniques
+Supervised Learning, Unsupervised Learning, Model Evaluation, Advanced ML Algorithms, Neural Networks, Deep Learning, Transfer Learning, Reinforcement Learning, Deployment
+Threat Analysis, Vulnerability Assessment, Penetration Testing, Malware Analysis, Incident Response

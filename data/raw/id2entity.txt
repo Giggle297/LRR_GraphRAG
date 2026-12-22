@@ -1,0 +1,165 @@
+1	AI Basics
+2	AI Ethics
+3	AI Planning
+4	AI in Robotics
+5	API Integration
+6	APIs
+7	AWS Fundamentals
+8	Advanced AI Models
+9	Advanced Asynchronous Programming
+10	Advanced Augmented Reality Techniques
+11	Advanced Big Data Techniques
+12	Advanced Blockchain Techniques
+13	Advanced Cloud Computing Techniques
+14	Advanced Data Engineering Techniques
+15	Advanced Data Science Techniques
+16	Advanced Database Management Techniques
+17	Advanced DevOps Techniques
+18	Advanced Digital Marketing Techniques
+19	Advanced Game Development Techniques
+20	Advanced Internet of Things Techniques
+21	Advanced ML Algorithms
+22	Advanced Mobile Development Techniques
+23	Advanced Quantum Computing Techniques
+24	Advanced Software Engineering Techniques
+25	Advanced Threat Detection
+26	Advanced UI/UX Design Techniques
+27	Advanced Virtual Reality Techniques
+28	Authentication
+29	Autonomous Systems
+30	Back-End Development (Node.js/PHP)
+31	Basic Functions
+32	CSS
+33	CloudFormation
+34	Compliance Standards
+35	Components
+36	Computer Vision
+37	Concurrency
+38	Constraint Satisfaction Problems
+39	Containers
+40	Context API
+41	Control Flow
+42	Core Concepts
+43	Cryptography
+44	Cyber Forensics
+45	Cybersecurity Basics
+46	DOM Manipulation
+47	Data Analysis
+48	Data Preprocessing
+49	Data Structures
+50	Data Types
+51	Data Visualization
+52	Database Design
+53	Decision Trees
+54	Deep Learning
+55	Deep Neural Networks
+56	Deployment
+57	Design Patterns
+58	Docker Basics
+59	Docker Compose
+60	Dockerfile
+61	EC2
+62	ES6+ Features
+63	Encryption
+64	Error Handling
+65	Ethical Hacking
+66	Event Handling
+67	Express.js
+68	Feature Engineering
+69	Feature Scaling
+70	File Handling
+71	Firewalls
+72	Front-End Frameworks (React/Angular/Vue)
+73	Full Stack Development
+74	Functions
+75	HTML Basics
+76	Hooks
+77	Hyperparameter Tuning
+78	IAM
+79	Images
+80	Incident Response
+81	Indexes
+82	Intro to Augmented Reality
+83	Intro to Big Data
+84	Intro to Blockchain
+85	Intro to Cloud Computing
+86	Intro to Data Engineering
+87	Intro to Database Management
+88	Intro to DevOps
+89	Intro to Digital Marketing
+90	Intro to Game Development
+91	Intro to Internet of Things
+92	Intro to ML
+93	Intro to Mobile Development
+94	Intro to Quantum Computing
+95	Intro to Software Engineering
+96	Intro to UI/UX Design
+97	Intro to Virtual Reality
+98	Introduction to Basics
+99	Introduction to Data Science
+100	Introduction to Node.js
+101	Introduction to Python
+102	JS Basics
+103	JSX
+104	JavaScript
+105	Joins
+106	KNN
+107	Lambda
+108	Libraries
+109	Linear Regression
+110	Logistic Regression
+111	ML Models
+112	Machine Learning Algorithms
+113	Malware Analysis
+114	Matplotlib
+115	Middleware
+116	Model Evaluation
+117	Model Optimization
+118	Modules
+119	Natural Language Processing
+120	Network Security
+121	Networking
+122	Neural Networks
+123	NumPy
+124	OOP
+125	Object-Oriented Programming
+126	Optimization Techniques
+127	Orchestration
+128	Pandas
+129	Penetration Testing
+130	Performance Optimization
+131	Problem Solving
+132	Progressive Web Apps
+133	Promises
+134	Props
+135	Python for Data Analysis
+136	Python for Data Science
+137	Queries
+138	Random Forest
+139	Reinforcement Learning
+140	Responsive Design
+141	Risk Management
+142	Routing
+143	S3
+144	SQL Basics
+145	SVM
+146	Scalability
+147	Search Algorithms
+148	Security Best Practices
+149	Serverless Architectures
+150	State Management
+151	Statistics
+152	Subqueries
+153	Supervised Learning
+154	Supervised Learning Basics
+155	Threat Analysis
+156	Transfer Learning
+157	Understanding Syntax
+158	Unsupervised Learning
+159	VPC
+160	Variables
+161	Version Control
+162	Volumes
+163	Vulnerability Assessment
+164	Web APIs
+165	Web Security
